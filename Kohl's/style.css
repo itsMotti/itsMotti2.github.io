@@ -1,0 +1,310 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+.inter-font {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    font-family: "Inter", Helvetica, Arial, sans-serif;
+}
+
+
+
+
+
+
+.first-line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-bottom: 1px solid lightgray;
+}
+
+.right-section {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.logo img {
+    display: flex;
+    align-items: center;
+    width: 115px;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    width: 430px;
+    height: 23px;
+    border: 0.5px solid black;
+    border-radius: 3px 3px;
+    padding: 3px 6px;
+    margin: 0 3px;
+}
+
+.search-bar img {
+    width: 19px;
+}
+
+.search-bar input {
+    border: none;
+    width: 100%;
+    height: 100%;
+    font-size: 11px;
+}
+
+.left-section {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.dashboard {
+    display: inline-flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 33px;
+    width: 40%;
+    font-size: 9px;
+}
+
+.dashboard span {
+    display: block;
+}
+
+.dashboard img{
+    width: 25px;
+}
+
+.sign-in {
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    align-content: flex-start;
+}
+
+.my-list {
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    align-content: flex-start;
+}
+
+.shopping-cart {
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    align-content: flex-start;
+}
+
+
+
+
+
+
+.second-line {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 3px 5px;
+    border-bottom: 1px solid lightgray;
+}
+
+.hamburger-menu {
+    display: inline-flex;
+    width: 130px;
+    align-items: center;
+    gap: 2px;
+}
+
+.hamburger-menu img {
+    width: 20px;
+}
+
+.store-selector {
+    display: inline-flex;
+    gap: 3px;
+    padding-left: 12px;
+    width: 950px;
+    align-items: center;
+    border-left: 1px solid lightgray;
+}
+
+.store-selector img {
+    width: 15px;
+}
+
+.other {
+    display: inline-flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+    width: 430px;
+
+}
+
+.other img {
+    width: 12px;
+}
+
+.card {
+    display: flex; 
+    align-items: center;
+    gap: 2px;
+}
+
+.baby-registry {
+    display: flex; 
+    align-items: center;
+    gap: 2px;
+}
+
+.coupons-section {
+    display: flex; 
+    align-items: center;
+    gap: 2px;
+}
+
+.help {
+    display: flex; 
+    align-items: center;
+    gap: 2px;
+}
+
+
+
+
+
+
+.products-section {
+    display: flex;
+    justify-content: flex-start;
+    font-size: 8px;
+    padding: 0 12px;
+    border-bottom: 1px solid lightgray;
+}
+
+.categories {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-weight: 750;
+    padding: 10px 0;
+    gap: 20px;
+    width: 92%;
+}
+
+.sales {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: red;
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+
+.section img {
+    width: 50px;
+}
+
+.coupons-collapsible {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    padding: 10px 0;
+    position: relative;
+    top: 1px;
+    background-color: #faf8f6;
+    gap: 3px;
+    width: 8%;
+}
+
+.coupons-index {
+    color: red;
+}
+
+.coupons-collapsible img {
+    width: 15px;
+}
+
+
+
+
+
+
+.main-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 650px;
+}
+
+.main-banner {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-image {
+    display: flex;
+}
+
+.banner-image img {
+    width: 100%;
+}
+
+.shipping-rail {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    width: 100%;
+    height: 40px;
+    gap: 3px;
+}
+
+.shipping-rail img {
+    display: flex;
+    align-items: center;
+    width: 42px;
+}
+
+.shipping-rail h3 {
+    display: flex;
+    text-transform: uppercase;
+    align-items: center;
+    font-size: 25px;
+    height: 100%;
+}
+
+.shipping-rail p {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    font-size: 14px;
+    height: 56%;
+}
+
+.shipping-rail a {
+    text-decoration: underline;
+    font-size: 10px;
+}
